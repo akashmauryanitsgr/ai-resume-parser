@@ -1,0 +1,52 @@
+JANE SMITH
+Senior Software Engineer
+jane.smith@email.com | +1 (415) 555-0192 | San Francisco, CA
+github.com/janesmith | linkedin.com/in/janesmith
+
+SUMMARY
+Results-driven software engineer with 7+ years of experience building scalable distributed systems
+and developer tooling. Passionate about clean architecture and open-source contributions.
+
+SKILLS
+Programming Languages: Python, Go, TypeScript, Rust, SQL
+Frameworks & Libraries: FastAPI, React, Django, PyTorch, LangChain
+Infrastructure: AWS (EC2, S3, Lambda, EKS), Docker, Kubernetes, Terraform
+Databases: PostgreSQL, Redis, MongoDB, Elasticsearch
+Tools: Git, GitHub Actions, Datadog, Grafana, Jira
+
+EXPERIENCE
+
+Staff Software Engineer | Stripe, Inc.  |  San Francisco, CA
+January 2022 – Present
+- Led design and implementation of a next-generation payment routing engine handling 2M+ TPS.
+- Reduced P99 latency by 40% through query optimization and caching strategies.
+- Mentored a team of 6 engineers and led bi-weekly architecture reviews.
+- Drove adoption of internal ML-powered fraud detection APIs across 3 product lines.
+
+Senior Software Engineer | Databricks  |  San Francisco, CA
+March 2019 – December 2021
+- Built and maintained core data pipeline infrastructure for the Delta Lake open-source project.
+- Designed REST APIs consumed by 500+ enterprise customers.
+- Championed migration from monolith to microservices, cutting deploy times by 60%.
+- Contributed 12k lines of production Go code across 3 repositories.
+
+Software Engineer | Lyft  |  San Francisco, CA
+June 2017 – February 2019
+- Developed real-time matching algorithms for driver-rider pairing.
+- Built A/B testing framework used by 15+ product teams.
+- Improved backend service reliability from 99.5% to 99.95% uptime.
+
+EDUCATION
+
+Master of Science, Computer Science
+Stanford University  |  Stanford, CA  |  2015 – 2017
+GPA: 3.9 / 4.0
+Specialization: Distributed Systems & Machine Learning
+
+Bachelor of Science, Computer Engineering
+University of Michigan  |  Ann Arbor, MI  |  2011 – 2015
+GPA: 3.7 / 4.0  |  Magna Cum Laude
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect – Professional (2023)
+- Google Cloud Professional Data Engineer (2022)
